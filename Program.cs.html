@@ -1,0 +1,37 @@
+<html>
+<head>
+<title>Program.cs</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #6c95eb;}
+.s1 { color: #d0d0d0;}
+.s2 { color: #bdbdbd;}
+</style>
+</head>
+<body bgcolor="#191a1c">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+Program.cs</font>
+</center></td></tr></table>
+<pre><span class="s0">namespace </span><span class="s1">aula2907</span><span class="s2">;</span>
+
+<span class="s0">class </span><span class="s1">Program</span>
+<span class="s2">{</span>
+    <span class="s0">static void </span><span class="s1">Main</span><span class="s2">()</span>
+    <span class="s2">{</span>
+        <span class="s1">List</span><span class="s2">&lt;</span><span class="s1">Ianimal</span><span class="s2">&gt; </span><span class="s1">animais </span><span class="s2">= </span><span class="s0">new </span><span class="s1">List</span><span class="s2">&lt;</span><span class="s1">Ianimal</span><span class="s2">&gt;</span>
+        <span class="s2">{</span>
+            <span class="s0">new </span><span class="s1">Cachorro</span><span class="s2">(),</span>
+            <span class="s0">new </span><span class="s1">Gato</span><span class="s2">(),</span>
+            <span class="s0">new </span><span class="s1">Passaro</span><span class="s2">()</span>
+        <span class="s2">};</span>
+        <span class="s0">foreach </span><span class="s2">(</span><span class="s1">var animal </span><span class="s0">in </span><span class="s1">animais</span><span class="s2">)</span>
+        <span class="s2">{</span>
+            <span class="s1">animal</span><span class="s2">.</span><span class="s1">Falar</span><span class="s2">();</span>
+            <span class="s1">animal</span><span class="s2">.</span><span class="s1">Correr</span><span class="s2">();</span>
+        <span class="s2">}</span>
+    <span class="s2">}</span>
+<span class="s2">}</span></pre>
+</body>
+</html>
